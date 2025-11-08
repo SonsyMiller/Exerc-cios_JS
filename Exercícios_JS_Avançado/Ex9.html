@@ -1,0 +1,57 @@
+!<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Document</title>
+<style>
+  body {
+    font-family: system-ui, sans-serif;
+    background: #2d2d2d;
+    color: #e5e7eb;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 90vh;
+  }
+  label {
+    font-size: 1.2rem;
+  }
+  input {
+    margin-top: 8px;
+    padding: 10px;
+    font-size: 1rem;
+    border-radius: 10px;
+    border: 1px solid #374151;
+    background: #1f2937;
+    color: #e5e7eb;
+    outline: none;
+    width: 250px;
+  }
+  input:focus {
+    border-color: #3b82f6;
+  }
+  .mensagem {
+    margin-top: 10px;
+    font-size: 0.95rem;
+  }
+  .carregando {
+    color: #facc15;
+  }
+  .erro {
+    color: #ef4444;
+  }
+  .sucesso {
+    color: #10b981;
+  }
+</style>
+</head>
+<body>
+  <label for="username">Escolha um nome de usuário:</label>
+  <input type="text" id="ipt" placeholder="Nome" />
+  <div id="mensagem" class="mensagem"></div>
+
+<script src="Ex9.js"></script>
+</body>
+</html>
